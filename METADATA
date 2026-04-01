@@ -7,18 +7,18 @@ description: "iperf is a tool for active measurements of the maximum achievable 
 third_party {
   license_type: NOTICE
   security {
-    tag: "NVD-CPE2.3:cpe:/a:iperf3_project:iperf3:3.11"
+    tag: "NVD-CPE2.3:cpe:/a:iperf3_project:iperf3:3.20"
   }
   last_upgrade_date {
-    year: 2025
-    month: 3
-    day: 25
+    year: 2026
+    month: 4
+    day: 1
   }
   homepage: "https://iperf.fr/"
   identifier {
     type: "Git"
     value: "https://github.com/esnet/iperf.git"
-    version: "76bd67f6e90e239a7686202d2b1b595159826d24"
-    closest_version: "3.11"
+    version: "0711330bacfaf1c2a804be66e7ecc26f481ede5d"
+    closest_version: "3.20"
   }
 }
